@@ -1,77 +1,57 @@
-## Welcome
-As a developer, I currently have experience in mobile development using the Dart language and the Flutter SDK. Our app has a positive impact on more than 400 users from 10 companies. My main expertise is in web development using the PHP language, exploring its full range of frameworks, scopes and standards.
+# Olá, eu sou Alerrandro Borges 👋
 
-<br/>
+Sou desenvolvedor full stack com foco em **Next.js, TypeScript e Node.js**. Já desenvolvi projetos de diferentes portes e segmentos, incluindo **landing pages, sites institucionais, painéis administrativos, sistemas de gestão e atendimento, plataformas de reservas, APIs e aplicativos móveis**.
 
-## Projects in production 
+Também desenvolvo integrações entre sistemas, automações de processos e soluções de inteligência artificial com a **API da OpenAI**. Atuo da implementação à operação em produção, com experiência em arquitetura de aplicações, modelagem de dados, liderança técnica e suporte.
 
-- [Portfolio - Alacid Pamplona](https://www.alacidfotografia.com) - A Portfolio for a photographer, to demonstrate his rehearsals and an agenda to get in touch with him. It has a small admin panel so he can modify his schedule.
+Atualmente, presto serviços de desenvolvimento de software para a [DataDevSoft](https://datadevsoft.com.br/).
 
-- [Landing Page - Easy ](https://easygestao.tech/) - A landing page to demonstrate the capabilities of a business management software company.
+## Projetos em destaque
 
+### ICMBio · Floresta Nacional de Carajás
 
-<br/>
+Desenvolvi **três sistemas web e um aplicativo móvel** para apoiar a visitação e a gestão de atrativos na Floresta Nacional de Carajás. Continuo responsável pelo **suporte e pela manutenção dos sistemas**, atendendo chamados, corrigindo problemas e implementando melhorias.
 
-## Package Composer
+- **[Flona Carajás](https://flonacarajas.com.br/)** — único sistema web aberto ao público, com acesso ao fluxo de visita autoguiada.
+- **Dois sistemas web internos** — apoiam a equipe na gestão de visitas, solicitações e reservas de atrativos.
+- **Aplicativo móvel** — complementa os sistemas web nas rotinas de visitação.
 
-- [Package - Return Century](https://packagist.org/packages/alerrandro/returncentury) - A simple PHP package to return the century of the year given.
+Os sistemas web usam **Next.js, React, TypeScript, Tailwind CSS e HeroUI**. As APIs usam **Node.js, Express, MySQL, Sequelize e Redis**, com **Socket.IO** para comunicação em tempo real e **DigitalOcean Spaces** para armazenamento de arquivos.
 
-- [Package - Return Dates](https://packagist.org/packages/alerrandro/returndate) - A simple package for Brazilian calendar date returns.
+### Fibra Nossa · VelocityNet
 
-- [Package - Validation and regex](https://packagist.org/packages/alerrandro/validador-e-regex) - A package for validating CPF/CNPJ and some regex.
+Durante minha prestação de serviços à [VelocityNet](https://velocitynet.com.br/), iniciei o projeto **Fibra Nossa** e liderei uma equipe de **dois desenvolvedores**.
 
-<br/>
+Desenvolvi o [Painel Fibra Nossa](https://painel.fibranossa.com.br/), que centraliza o gerenciamento de **OLTs, ONUs e outros recursos da rede de fibra óptica**. Também construí o **aplicativo móvel do Fibra Nossa** com **Flutter e Dart**, usado pelos clientes da operação.
 
-## Articles
+## Tecnologias
 
-- [PHP - Typed class constants](https://medium.com/@alerrandrokaton/php-typed-class-constants-d40eac11dbf5)
+| Área | Tecnologias principais | Experiência complementar |
+| --- | --- | --- |
+| **Front-end** | Next.js, React, TypeScript, Tailwind CSS, HeroUI | JavaScript, HTML5, CSS3, Bootstrap, jQuery |
+| **Back-end** | Node.js, Express, TypeScript, APIs REST, Socket.IO | PHP, Laravel, Symfony, Slim, Composer, PHPUnit, padrões PHP-FIG |
+| **Dados e armazenamento** | MySQL, Sequelize, Redis, DigitalOcean Spaces | SQL Server, SQLite, MongoDB |
+| **IA e automação** | API da OpenAI, integração de APIs e automação de processos | |
+| **Mobile** | Flutter, Dart | Android Studio |
+| **Infraestrutura** | Linux (Ubuntu), Nginx, PM2, HTTPS/TLS | |
+| **Versionamento** | Git, GitHub | Git Flow, GitLab, Bitbucket |
 
-<br/>
+## Infraestrutura e operação em produção
 
+Configuro e mantenho servidores **Ubuntu** para publicar aplicações web e APIs. Uso **Nginx** como proxy reverso para encaminhar o tráfego por domínio e **PM2** para gerenciar processos Node.js, acompanhar logs e configurar a reinicialização automática dos serviços.
 
+Também configuro **HTTPS com certificados TLS**, redirecionamento de HTTP para HTTPS e controles de acesso aos serviços no servidor.
 
-## Skills: languages, frameworks, databases
+## Pacotes Composer
 
+- [Return Century](https://packagist.org/packages/alerrandro/returncentury) — identifica o século correspondente a um ano.
+- [Return Date](https://packagist.org/packages/alerrandro/returndate) — utilitários para trabalhar com datas no padrão brasileiro.
+- [Validador e Regex](https://packagist.org/packages/alerrandro/validador-e-regex) — validação de CPF e CNPJ e expressões regulares reutilizáveis.
 
-- PHP / Laravel / Symfony / Slim Framework / PHP-FIG / PHPUnit / Composer 
+## Artigo
 
-- Flutter / Dart / Android Studio
+- [PHP · Constantes de classe tipadas](https://medium.com/@alerrandrokaton/php-typed-class-constants-d40eac11dbf5)
 
-- HTML5 / CSS3 / Javascript / Bootstrap / jQuery / Tailwind / React
+## Contato
 
-- MySQL / SQL Server / SQLite / MongoDB
-
-- Git / GitHub / Git Flow / GitLab / BitBucket
-
-<br/>
-
-<div align="center">
-
-[![alerrandro1999](https://github-readme-stats.vercel.app/api/top-langs/?username=alerrandro1999&hide=html,css,scss,ruby,hack,batchfile,shell,pascal,blade,twig,cmake,swift,c++,go,kotlin,javascript,objective-c&layout=compact&theme=default&langs_count=15)](https://github.com/anuraghazra/github-readme-stats)
-
-</div>
-
-<br/>
-
-
-<div align="center">
-  <img src="https://api.daily.dev/devcards/94e783b68c324d85b66c9d8998357081.png?r=e4q" width="250" height="380" />
-</div>
-
-<br/>
-
-<div align="center">
-<br><p align="centre"><b>Visitors Count</b></p>  
-<p align="center"><img align="center" src="https://profile-counter.glitch.me/{alerrandro1999}/count.svg" /></p> 
-<br>
-</div>
-
-
-<a href="mailto:alerrandrokaton@gmail.com" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=Gmail&logo=gmail&label=&color=D14836&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="gmail logo"  />
-  </a>
-  <a href="https://www.linkedin.com/in/alerrandro-borges-b45a6a1a1/" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=LinkedIn&logo=linkedin&label=&color=0077B5&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="linkedin logo"  />
-  </a>
-
- 
+[LinkedIn](https://www.linkedin.com/in/alerrandro-borges-b45a6a1a1/) · [E-mail](mailto:alerrandrokaton@gmail.com)
